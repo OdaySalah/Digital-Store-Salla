@@ -1,0 +1,10 @@
+<section class="product container">
+  <h1>{{ product.title }}</h1>
+  <div class="gallery">
+    {% for media in product.media %}
+      <img src="{{ media.src }}" alt="{{ media.alt | default: product.title }}">
+    {% endfor %}
+  </div>
+  <div class="price">{{ product.price | money }}</div>
+  <div class="description">{{ product.description_html }}</div>
+</section>

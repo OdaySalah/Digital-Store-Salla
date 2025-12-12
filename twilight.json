@@ -1,0 +1,47 @@
+{
+  "name": "salla-starter-theme",
+  "title": {
+    "en": "Salla Starter Theme",
+    "ar": "قالب سلة - بداية"
+  },
+  "version": "0.1.0",
+  "author": "Your Name",
+  "description": {
+    "en": "Minimal starter theme for Salla",
+    "ar": "قالب بداية بسيط لسلة"
+  },
+  "settings": [
+    {
+      "id": "hero_title",
+      "type": "text",
+      "label": {
+        "ar": "عنوان الصفحة الرئيسية",
+        "en": "Hero title"
+      }
+    },
+    {
+      "id": "hero_subtitle",
+      "type": "text",
+      "label": {
+        "ar": "النص الفرعي",
+        "en": "Hero subtitle"
+      }
+    },
+    {
+      "id": "hero_cta_text",
+      "type": "text",
+      "label": {
+        "ar": "نص زر CTA",
+        "en": "CTA text"
+      }
+    },
+    {
+      "id": "hero_cta_url",
+      "type": "text",
+      "label": {
+        "ar": "رابط زر CTA",
+        "en": "CTA URL"
+      }
+    }
+  ]
+}

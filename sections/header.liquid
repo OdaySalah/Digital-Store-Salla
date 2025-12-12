@@ -1,0 +1,12 @@
+<header class="site-header">
+  <div class="container">
+    <a href="{{ routes.root_url }}" class="logo">
+      <img src="{{ asset_url 'logo.svg' }}" alt="{{ shop.name }}">
+    </a>
+    <nav class="main-nav">
+      {% for link in shop.navigation.main %}
+        <a href="{{ link.url }}">{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

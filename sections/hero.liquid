@@ -1,0 +1,9 @@
+<section class="hero">
+  <div class="container">
+    <h1>{{ settings.hero_title | default: "مرحبًا بك في متجري" }}</h1>
+    <p>{{ settings.hero_subtitle | default: "اكتشف منتجاتنا المختارة" }}</p>
+    {% if settings.hero_cta_text %}
+      <a class="btn" href="{{ settings.hero_cta_url }}">{{ settings.hero_cta_text }}</a>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page_title | default: shop.name }}</title>
+  <link rel="stylesheet" href="{{ asset_url 'styles.css' }}">
+  {{ content_for_head }}
+</head>
+<body>
+  {% section 'header' %}
+  <main>
+    {{ content_for_layout }}
+  </main>
+  {% section 'footer' %}
+  <script src="{{ asset_url 'script.js' }}"></script>
+  {{ content_for_footer }}
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "salla-starter-theme",
+  "version": "0.1.0",
+  "description": "Minimal Salla theme starter",
+  "scripts": {
+    "start": "salla theme:serve",
+    "build": "echo 'build steps if needed'"
+  },
+  "author": "",
+  "license": "MIT"
+}

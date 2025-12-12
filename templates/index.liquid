@@ -1,0 +1,9 @@
+{% section 'hero' %}
+<section class="featured container">
+  <h2>منتجات مميزة</h2>
+  <div class="grid">
+    {% for product in collections.frontpage.products %}
+      {% include 'product-card' with product %}
+    {% endfor %}
+  </div>
+</section>
